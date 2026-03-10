@@ -1,0 +1,42 @@
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="forside.css">
+</head>
+<body>
+
+<div style="height: 1000vh;">
+    <div id="scrolly-video"></div>
+</div>
+
+<div class="container">
+    <div class="green"></div>
+    <div class="red"></div>
+    <div class="green"></div>
+    <div class="red"></div>
+    <div class="green"></div>
+    <div class="red"></div>
+    <div class="green"></div>
+    <div class="red"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/scrolly-video@latest/dist/scrolly-video.js"></script>
+
+<script type="text/javascript">
+    new ScrollyVideo({
+        scrollyVideoContainer: "scrolly-video",
+        src: "images/three.mp4",
+        sticky: true,
+        trackScroll: true,
+        transitionSpeed: 1,
+        frameThreshold: 0.1,
+    })
+</script>
+
+
+</body>
+</html>
